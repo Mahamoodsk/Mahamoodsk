@@ -4,6 +4,7 @@
 
 I am a third-year B.E. Computer Science & Engineering (Data Science) undergraduate at Narayana Engineering College, Nellore. I enjoy turning datasets and ideas into practical applications and am looking for internship opportunities across Data Science, AI/ML, Data Analytics and Software Development.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-72e3c2?style=for-the-badge&logo=vercel&logoColor=black)](./portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/shaik-mahamood-60875831b)
 [![GitHub](https://img.shields.io/badge/GitHub-Mahamoodsk-181717?style=for-the-badge&logo=github)](https://github.com/Mahamoodsk)
 [![Email](https://img.shields.io/badge/Email-Contact%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shaikmohamood4@gmail.com)
@@ -65,6 +66,5 @@ October 2024 – Present · **Current CGPA: 9.12/10**
 - **Email:** [shaikmohamood4@gmail.com](mailto:shaikmohamood4@gmail.com)
 - **LinkedIn:** [linkedin.com/in/shaik-mahamood-60875831b](https://www.linkedin.com/in/shaik-mahamood-60875831b)
 - **GitHub:** [github.com/Mahamoodsk](https://github.com/Mahamoodsk)
-- **Phone:** +91 6303071491
 
 *Build consistently. Learn deeply. Solve meaningful problems.*
