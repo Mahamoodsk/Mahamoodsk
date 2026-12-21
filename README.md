@@ -8,7 +8,7 @@ Certificates: https://drive.google.com/drive/folders/1g40g9gcEGPoUEfZ9bc2SCtXbsv
 - Data Science Intern at ShadowFox (Oct-Nov 2025, remote)
 - Built deployed stock-market dashboard used by 70+ users
 - Hackathon team lead, finals twice
-- Freelance data analyst on Fiverr
+- Offering freelance data services on Fiverr — data cleaning, dashboards, EDA (3 live gigs)
 ## Skills
 Data/ML: Python, Pandas, NumPy, SQL, EDA, Data Cleaning, Matplotlib, Seaborn, Scikit-learn, Statistics
 Software: Java, Spring Boot, React, REST APIs, PostgreSQL, MySQL, Git/GitHub, Excel
