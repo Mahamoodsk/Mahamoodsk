@@ -2,7 +2,7 @@
 ### B.Tech Data Science (2028) | Data Science & ML Intern | Python, SQL, Pandas
 Third-year B.Tech Data Science student at Narayana Engineering College, Nellore (CGPA 9.12/10). I turn messy data into clean datasets, analysis, dashboards and ML applications. Open to paid internships in Data Science, Data Analytics, ML/AI and Software.
 LinkedIn: https://www.linkedin.com/in/shaik-mahamood-60875831b
-Portfolio: https://mahamoodsk.vercel.app
+Portfolio: https:/mahamood-portfolio.vercel.app
 Certificates: https://drive.google.com/drive/folders/1g40g9gcEGPoUEfZ9bc2SCtXbsvwAQZnI
 ## About
 - Data Science Intern at ShadowFox (Oct-Nov 2025, remote)
